@@ -1,5 +1,5 @@
 # New Project
 
 This project was create on local system.
-created by Trilok kumar !
+created by Trilok kumar !.
 
